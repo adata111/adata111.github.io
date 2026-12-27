@@ -24,7 +24,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I’m currently a Software Engineer at Google India.
+I’m currently a PhD student in the <a href="https://rl.uni-freiburg.de/">Robot Learning Lab</a> at the University of Freiburg. Previously, I was a Software Engineer at Google India.
 
 My research focuses on advancing <b>Embodied AI</b> — developing intelligent agents capable of commonsense reasoning to perform household tasks effectively in dynamic environments.
 
